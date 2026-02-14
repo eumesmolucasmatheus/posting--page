@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posting Page - Simulador de Rede Social</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>📱 Posting Page</h1>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <article class="post-form">
+                <h2>Criar novo post</h2>
+                <form id="postForm">
+                    <div class="form-group">
+                        <label for="titulo">Título do post:</label>
+                        <input 
+                            type="text" 
+                            id="titulo" 
+                            name="titulo" 
+                            placeholder="Digite o título do seu post..."
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="conteudo">Conteúdo:</label>
+                        <textarea 
+                            id="conteudo" 
+                            name="conteudo" 
+                            rows="6" 
+                            placeholder="O que você está pensando?"
+                            required
+                        ></textarea>
+                    </div>
+                    
+                    <button type="submit" id="btnPublicar">
+                        <span>📤</span> Publicar post
+                    </button>
+                </form>
+            </article>
+
+            <aside class="feed">
+                <h2>Feed de posts</h2>
+                <div class="post-renderizado" id="postRenderizado">
+                    <h3 id="renderizador-titulo">Aguardando post...</h3>
+                    <p id="renderizador-conteudo">Seu post aparecerá aqui após a publicação</p>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Posting Page - Projeto de consumo de API</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
